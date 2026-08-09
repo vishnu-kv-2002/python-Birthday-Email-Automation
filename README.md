@@ -123,7 +123,7 @@ This keeps your email credentials private.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/Birthday-Email-Automation.git
+git clone https://github.com/yourusername/python-Birthday-Email-Automation.git
 ```
 
 2. Navigate to the project:
