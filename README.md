@@ -129,7 +129,7 @@ git clone https://github.com/yourusername/python-Birthday-Email-Automation.git
 2. Navigate to the project:
 
 ```bash
-cd Birthday-Email-Automation
+cd python-Birthday-Email-Automation
 ```
 
 3. Install dependencies:
